@@ -12,7 +12,7 @@
 ## Official Downloads (Free)
 
 - [Windows x64 Release (v1.2.2)](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.2.2/HermesSub-win-x64.zip): Standalone desktop package for Windows 10/11.
-- [macOS Apple Silicon Release (v1.2.1)](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.2.1/HermesSub-osx-arm64.zip): Native desktop package for M1/M2/M3/M4 Macs.
+- [macOS Apple Silicon Release (v1.2.2)](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.2.2/HermesSub-osx-arm64.zip): Native desktop package for M1/M2/M3/M4 Macs.
 - [GitHub Releases Hub](https://github.com/HermesSub/hermessub.github.io/releases): Changelog, release binaries, and community game dictionaries.
 
 ## Official Pages
