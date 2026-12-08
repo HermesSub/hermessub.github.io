@@ -11,8 +11,8 @@
 
   <p>
     <a href="https://hermessub.com/"><img src="https://img.shields.io/badge/Website-hermessub.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website HermesSub" /></a>
-    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.0"><img src="https://img.shields.io/badge/Windows-v1.3.0-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v1.3.0" /></a>
-    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.0"><img src="https://img.shields.io/badge/macOS-v1.3.0-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS v1.3.0" /></a>
+    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/Windows-v1.3.1-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v1.3.1" /></a>
+    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/macOS-v1.3.1-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS v1.3.1" /></a>
     <a href="https://www.facebook.com/hermessub"><img src="https://img.shields.io/badge/Facebook-HermesSub-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook HermesSub" /></a>
   </p>
 
@@ -56,8 +56,8 @@ Khác với các công cụ OCR dịch rời rạc từng câu dễ loạn xưng
 
 | Nền tảng | Phiên bản | Link tải chính (GitHub) | Link dự phòng (Cloudflare R2) | Ghi chú |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows 10 / 11 (64-bit)** | `v1.3.0` | [Tải HermesSub-win-x64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.0/HermesSub-win-x64.zip) | [Mirror Windows](https://media.hermessub.com/Releases/v1.3.0/HermesSub-win-x64.zip) | Giải nén chạy ngay |
-| **macOS (Apple Silicon & Intel)** | `v1.3.0` | [Tải HermesSub-osx-arm64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.0/HermesSub-osx-arm64.zip) | [Mirror macOS](https://media.hermessub.com/Releases/v1.3.0/HermesSub-osx-arm64.zip) | Giải nén chạy ngay |
+| **Windows 10 / 11 (64-bit)** | `v1.3.1` | [Tải HermesSub-win-x64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.1/HermesSub-win-x64.zip) | [Mirror Windows](https://media.hermessub.com/Releases/v1.3.1/HermesSub-win-x64.zip) | Giải nén chạy ngay |
+| **macOS (Apple Silicon & Intel)** | `v1.3.1` | [Tải HermesSub-osx-arm64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.1/HermesSub-osx-arm64.zip) | [Mirror macOS](https://media.hermessub.com/Releases/v1.3.1/HermesSub-osx-arm64.zip) | Giải nén chạy ngay |
 | **Mobile (iOS & Android)** | *Sắp ra mắt* | Đang hoàn thiện | - | Điều khiển phụ đề & lồng tiếng Smart TV từ điện thoại |
 
 > Xem lịch sử cập nhật chi tiết và kho gói dữ liệu game tại **[GitHub Releases](https://github.com/HermesSub/hermessub.github.io/releases)** hoặc tải trực tiếp trên **[hermessub.com](https://hermessub.com/)**.
