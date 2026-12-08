@@ -30,7 +30,7 @@
   <a href="https://hermessub.com/">
     <img src="https://hermessub.com/videos/hermessub-promo-poster.webp" alt="HermesSub - Dịch phụ đề và lồng tiếng game thời gian thực trên PC, Mac, PS5 và Smart TV" width="840" />
   </a>
-  <p><sub>Bấm vào ảnh để xem video trình diễn thực tế trực tiếp tại <a href="https://hermessub.com/">hermessub.com</a></sub></p>
+  <p><sub>Bấm vào ảnh để xem video tại <a href="https://hermessub.com/">hermessub.com</a></sub></p>
 </div>
 
 ---
@@ -86,10 +86,6 @@ HermesSub **không can thiệp phần cứng, không chỉnh sửa tệp hệ th
 1. **Giữ nguyên trải nghiệm PS5 gốc (`0ms`):** Tay cầm DualSense vẫn kết nối trực tiếp vào máy PS5 trên tài khoản PSN chính, xuất hình ảnh 4K HDR nguyên bản qua cáp HDMI lên TV.
 2. **Đọc thoại ngầm trong mạng nội bộ:** HermesSub lấy khung hình hộp thoại thông qua kết nối **PS5 Remote Play** (bằng tài khoản PSN phụ), **chiaki-ng** hoặc **HDMI Capture Card** ngay trong mạng LAN/Wi-Fi gia đình.
 3. **Hiển thị phụ đề & lồng tiếng tức thì:** Câu thoại được OCR tại máy, dịch chuẩn ngữ cảnh và đẩy lớp phụ đề tiếng Việt sắc nét nổi trực tiếp lên **Smart TV** (hoặc màn hình PC/Mac) kèm giọng đọc AI nếu bật lồng tiếng.
-
-<div align="center">
-  <img src="https://hermessub.com/images/daily-ps5-flow.webp" alt="Sơ đồ luồng chơi PS5 không cần hack và hiển thị phụ đề 0ms lên Smart TV với HermesSub" width="800" />
-</div>
 
 - [Hướng dẫn ghép nối PS5 lần đầu, kết nối chiaki-ng & chơi 0ms trên Smart TV](https://hermessub.com/guides/)
 
