@@ -11,8 +11,8 @@
 
   <p>
     <a href="https://hermessub.com/"><img src="https://img.shields.io/badge/Website-hermessub.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website HermesSub" /></a>
-    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/Windows-v1.3.1-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v1.3.1" /></a>
-    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.1"><img src="https://img.shields.io/badge/macOS-v1.3.1-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS v1.3.1" /></a>
+    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.2"><img src="https://img.shields.io/badge/Windows-v1.3.2-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v1.3.2" /></a>
+    <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.3.2"><img src="https://img.shields.io/badge/macOS-v1.3.2-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS v1.3.2" /></a>
     <a href="https://www.facebook.com/hermessub"><img src="https://img.shields.io/badge/Facebook-HermesSub-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook HermesSub" /></a>
   </p>
 
@@ -30,7 +30,7 @@
   <a href="https://hermessub.com/">
     <img src="https://hermessub.com/videos/hermessub-promo-poster.webp" alt="HermesSub - Dịch phụ đề và lồng tiếng game thời gian thực trên PC, Mac, PS5 và Smart TV" width="840" />
   </a>
-  <p><sub>Bấm vào ảnh để xem video trình diễn thực tế trực tiếp tại <a href="https://hermessub.com/">hermessub.com</a></sub></p>
+  <p><sub>Bấm vào ảnh để xem video tại <a href="https://hermessub.com/">hermessub.com</a></sub></p>
 </div>
 
 ---
@@ -56,8 +56,8 @@ Khác với các công cụ OCR dịch rời rạc từng câu dễ loạn xưng
 
 | Nền tảng | Phiên bản | Link tải chính (GitHub) | Link dự phòng (Cloudflare R2) | Ghi chú |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows 10 / 11 (64-bit)** | `v1.3.1` | [Tải HermesSub-win-x64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.1/HermesSub-win-x64.zip) | [Mirror Windows](https://media.hermessub.com/Releases/v1.3.1/HermesSub-win-x64.zip) | Giải nén chạy ngay |
-| **macOS (Apple Silicon & Intel)** | `v1.3.1` | [Tải HermesSub-osx-arm64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.1/HermesSub-osx-arm64.zip) | [Mirror macOS](https://media.hermessub.com/Releases/v1.3.1/HermesSub-osx-arm64.zip) | Giải nén chạy ngay |
+| **Windows 10 / 11 (64-bit)** | `v1.3.2` | [Tải HermesSub-win-x64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.2/HermesSub-win-x64.zip) | [Mirror Windows](https://media.hermessub.com/Releases/v1.3.2/HermesSub-win-x64.zip) | Giải nén chạy ngay |
+| **macOS (Apple Silicon & Intel)** | `v1.3.2` | [Tải HermesSub-osx-arm64.zip](https://github.com/HermesSub/hermessub.github.io/releases/download/v1.3.2/HermesSub-osx-arm64.zip) | [Mirror macOS](https://media.hermessub.com/Releases/v1.3.2/HermesSub-osx-arm64.zip) | Giải nén chạy ngay |
 | **Mobile (iOS & Android)** | *Sắp ra mắt* | Đang hoàn thiện | - | Điều khiển phụ đề & lồng tiếng Smart TV từ điện thoại |
 
 > Xem lịch sử cập nhật chi tiết và kho gói dữ liệu game tại **[GitHub Releases](https://github.com/HermesSub/hermessub.github.io/releases)** hoặc tải trực tiếp trên **[hermessub.com](https://hermessub.com/)**.
@@ -86,10 +86,6 @@ HermesSub **không can thiệp phần cứng, không chỉnh sửa tệp hệ th
 1. **Giữ nguyên trải nghiệm PS5 gốc (`0ms`):** Tay cầm DualSense vẫn kết nối trực tiếp vào máy PS5 trên tài khoản PSN chính, xuất hình ảnh 4K HDR nguyên bản qua cáp HDMI lên TV.
 2. **Đọc thoại ngầm trong mạng nội bộ:** HermesSub lấy khung hình hộp thoại thông qua kết nối **PS5 Remote Play** (bằng tài khoản PSN phụ), **chiaki-ng** hoặc **HDMI Capture Card** ngay trong mạng LAN/Wi-Fi gia đình.
 3. **Hiển thị phụ đề & lồng tiếng tức thì:** Câu thoại được OCR tại máy, dịch chuẩn ngữ cảnh và đẩy lớp phụ đề tiếng Việt sắc nét nổi trực tiếp lên **Smart TV** (hoặc màn hình PC/Mac) kèm giọng đọc AI nếu bật lồng tiếng.
-
-<div align="center">
-  <img src="https://hermessub.com/images/daily-ps5-flow.webp" alt="Sơ đồ luồng chơi PS5 không cần hack và hiển thị phụ đề 0ms lên Smart TV với HermesSub" width="800" />
-</div>
 
 - [Hướng dẫn ghép nối PS5 lần đầu, kết nối chiaki-ng & chơi 0ms trên Smart TV](https://hermessub.com/guides/)
 
