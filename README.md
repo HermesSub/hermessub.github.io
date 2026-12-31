@@ -13,7 +13,9 @@
     <a href="https://hermessub.com/"><img src="https://img.shields.io/badge/Website-hermessub.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website HermesSub" /></a>
     <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.4.0"><img src="https://img.shields.io/badge/Windows-v1.4.0-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v1.4.0" /></a>
     <a href="https://github.com/HermesSub/hermessub.github.io/releases/tag/v1.4.2"><img src="https://img.shields.io/badge/macOS-v1.4.2-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS v1.4.2" /></a>
-    <a href="https://www.facebook.com/hermessub"><img src="https://img.shields.io/badge/Facebook-HermesSub-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook HermesSub" /></a>
+    <a href="https://www.facebook.com/hermessub"><img src="https://img.shields.io/badge/Facebook_Page-HermesSub-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Page HermesSub" /></a>
+    <a href="https://www.facebook.com/groups/hermessub"><img src="https://img.shields.io/badge/Facebook_Group-Community-0B4FA8?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Group HermesSub" /></a>
+    <a href="https://t.me/hermessub_com"><img src="https://img.shields.io/badge/Telegram-hermessub__com-0EA5E9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram HermesSub" /></a>
   </p>
 
   <p>
@@ -206,4 +208,7 @@ HermesSub **không can thiệp phần cứng, không chỉnh sửa tệp hệ th
 - **Hướng dẫn sử dụng:** [https://hermessub.com/guides/](https://hermessub.com/guides/)
 - **Chính sách Quyền riêng tư:** [https://hermessub.com/privacy/](https://hermessub.com/privacy/)
 - **Facebook Page:** [facebook.com/hermessub](https://www.facebook.com/hermessub)
+- **Facebook Group:** [facebook.com/groups/hermessub](https://www.facebook.com/groups/hermessub)
+- **Telegram:** [t.me/hermessub_com](https://t.me/hermessub_com)
+- **Bản đồ tương tác GTA VI:** [gta6.hermessub.com](https://gta6.hermessub.com/)
 - **Email hỗ trợ:** `contact@hermessub.com`
