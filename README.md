@@ -47,7 +47,7 @@
 | :--- | :--- |
 | **Dịch &amp; lồng tiếng** | Tức thì ngay lúc chơi: phụ đề, menu, sách, tin nhắn &amp; thay thế chữ gốc |
 | **Giọng đọc tiếng Việt** | **60+ giọng nói** Bắc - Nam offline &amp; HD, kèm **TrueVoice** &amp; **VoiceStudio** |
-| **Kho game tra cứu sẵn** | **Gần 200 tựa game** hiển thị tức thì, liên tục cập nhật thêm |
+| **Kho game dịch tức thì** | **Gần 200 tựa game** hiển thị tức thì, liên tục cập nhật thêm |
 | **Chơi console an toàn** | Không hack PS5, không mod PC, không theo dõi người dùng |
 | **Tải về &amp; dùng ngay** | Miễn phí, giải nén mở chạy ngay trên Windows &amp; macOS |
 
@@ -110,7 +110,7 @@ shasum -a 256 ./HermesSub-osx-arm64.zip
 - Hỗ trợ **đa tài khoản PSN**, **Xbox Remote Play** và **Capture Card HDMI**.
 - Nâng cấp hình ảnh trực tiếp ngay trong ứng dụng: **Upscale, FrameGen &amp; Color LUTs** trên cả Windows &amp; macOS; **Windows có thêm DLSS 5**.
 
-### 4. Kho dữ liệu gần 200 game tra cứu tức thì
+### 4. Kho dữ liệu gần 200 game dịch tức thì
 - Gần 200 tựa game đã sẵn sàng mở lên chơi ngay, hiển thị tức thì không chờ dịch từng câu và liên tục được bổ sung thêm.
 - Nổi bật: *Grand Theft Auto VI, Ghost of Yōtei, Black Myth: Wukong, Cyberpunk 2077, Death Stranding 2, Red Dead Redemption 2, Baldur's Gate 3, Alan Wake 2, Elden Ring, The Witcher 3, Final Fantasy VII Rebirth, Resident Evil 4...*
 
@@ -197,7 +197,7 @@ Xem hướng dẫn từng bước kèm ảnh chụp tại **[hermessub.com/guide
   </tr>
 </table>
 
-### Kho thư viện gần 200 game tra cứu tức thì
+### Kho thư viện gần 200 game dịch tức thì
 <p align="center">
   <img src="https://hermessub.com/images/demo/game-library-real.webp" alt="Kho thư viện dịch offline thực tế của HermesSub" width="900" />
 </p>
@@ -318,7 +318,7 @@ Xem hướng dẫn từng bước kèm ảnh chụp tại **[hermessub.com/guide
 - **Context-Smart Translation & In-Place Replacement:** Tracks dialogue history for natural character pronouns and translates menus, books, phone chats, and subtitles cleanly without console hacks or PC mods.
 - **60+ Voices, TrueVoice & VoiceStudio:** 60+ offline and HD regional voices auto-cast by role, **HermesSub TrueVoice** (learns character voices directly from gameplay without manual recording), and **HermesSub VoiceStudio** (create custom voices from live game audio, your mic, or clean audio files).
 - **Play Anywhere & Live Visual Boost:** Home LAN or remote PS5 over the Internet, multi-account PSN, Xbox Remote Play, HDMI Capture Cards, plus **Upscale, FrameGen, Color LUTs** (Windows & macOS) and **DLSS 5** (Windows).
-- **Nearly 200 Instant-Lookup Games:** Ready to play right away with regular additions.
+- **Nearly 200 Instant-Translate Games:** Ready to play right away with regular additions.
 - **24 Artistic Subtitle Frames & 6 Handcrafted Themes:** 5 offline Vietnamese fonts, PC / Smart TV / OBS sync, voice-only mode, and instant theme switching.
 - **Companion Tool #1:** [GTA VI Vietnamese Interactive Map](https://gta6.hermessub.com/) (11,259 markers, 341 safes with codes, Day / Night mode).
 - **Local-First & Safe Updates:** Local OCR, DPAPI / Keychain encrypted API keys and pairing data, no ads or trackers, and user data under `%LocalAppData%\HermesSub\` is never touched by app updates.
